@@ -1,60 +1,54 @@
-💠 Modix Game Panel: Installation Guide
-📦 Download Modix
+💠 Modix Game Panel — Installation Guide
+📥 Download Modix
 
-🡒 Go to the official GitHub release page
-https://github.com/DaleMarkie/ModixGamePanel
+- Download the latest Modix.zip release.
+- Right-click the ZIP → Extract All
+- Extract it to a permanent folder, for example:
 
-Download the latest Modix.zip file.
-Right-click the ZIP
-Extract it to:
+C:/Users/<YourUser>/Modix/
 
-C:/Users/<YourUser>/thefolderhere/
-✅ Do not run from Downloads or Desktop
+⚠️ Do NOT run Modix from Desktop or Downloads.
+It must be in a stable folder or it will break.
 
-⚙️ Install Requirements
+==
 
-Make sure you have:
+⚙️ Requirements
 
-🟢 Node.js v18+
-🐍 Python 3.10+
-📦 pip (comes with Python)
+Make sure you have the following installed:
 
-You can check versions with:
+- 🟢 Node.js v18+
+- 🐍 Python 3.10+
+- 📦 pip (included with Python)
+
+Check versions:
 
 node -v
 python --version
 
-⚡ Install Modix Dependencies
+===
 
-Open Command Prompt inside:
+Open Command Prompt inside your Modix folder:
+
 C:/Users/<YourUser>/Modix/
 
-Then run:
+- Install frontend dependencies:
 npm install
 
-Next, install backend dependencies:
-
+- Install backend dependencies:
 pip install fastapi uvicorn psutil httpx sse_starlette requests passlib
+
+
+===
 
 💻 Start Modix
 
-After everything installs, run:
+- Once everything is installed, start Modix with:
 
 npm run dev
+
 
 This will:
 
-🖥️ Start the React frontend
-⚙️ Start the FastAPI backend
-💻 Launch the Modix desktop app automatically
-
-🚀 Launch Normally Next Time
-
-Once setup is done, you can open Modix with:
-
-npm run dev
-
-🧰 Common Fixes
-Missing module: Run npm install or pip install <module>reinstall
-Backend not running: Restart Modix
-💠 Modix Game Panel: Installation Guide
+- 🖥️ Start the React frontend
+- ⚙️ Start the FastAPI backend
+- 🚀 Launch the Modix desktop window automatically
