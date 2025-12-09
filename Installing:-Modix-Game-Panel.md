@@ -1,25 +1,60 @@
-⚡ Getting Started / Local Installation
+💠 Modix Game Panel: Installation Guide
+📦 Download Modix
 
-- Run Modix Game Panel locally in just a few steps:
+🡒 Go to the official GitHub release page
+https://github.com/DaleMarkie/ModixGamePanel
 
-💾 1. Download the Project
+Download the latest Modix.zip file.
+Right-click the ZIP
+Extract it to:
 
-- Download the repository (Modix-Windows--main)
-- Place the folder anywhere on your PC
+C:/Users/<YourUser>/thefolderhere/
+✅ Do not run from Downloads or Desktop
 
-✏️ 2. Rename the Folder (Optional)
+⚙️ Install Requirements
 
-- You can rename it (e.g., Modix-Local) — this won’t affect functionality
+Make sure you have:
 
-📦 3. Install Dependencies
+🟢 Node.js v18+
+🐍 Python 3.10+
+📦 pip (comes with Python)
 
-- Open Command Prompt or PowerShell inside the Modix folder, then run:
+You can check versions with:
 
+node -v
+python --version
+
+⚡ Install Modix Dependencies
+
+Open Command Prompt inside:
+C:/Users/<YourUser>/Modix/
+
+Then run:
 npm install
+
+Next, install backend dependencies:
+
+pip install fastapi uvicorn psutil httpx sse_starlette requests passlib
+
+💻 Start Modix
+
+After everything installs, run:
+
 npm run dev
 
-Step 1: npm install — installs all required dependencies Step 2: npm run dev — launches Modix
+This will:
 
-🌐 4. Access the Panel
+🖥️ Start the React frontend
+⚙️ Start the FastAPI backend
+💻 Launch the Modix desktop app automatically
 
-Once it’s running, open your browser and visit:
+🚀 Launch Normally Next Time
+
+Once setup is done, you can open Modix with:
+
+npm run dev
+
+🧰 Common Fixes
+Missing module: Run npm install or pip install <module>reinstall
+Backend not running: Restart Modix
+💠 Modix Game Panel: Installation Guide
