@@ -52,3 +52,11 @@ This will:
 - 🖥️ Start the React frontend
 - ⚙️ Start the FastAPI backend
 - 🚀 Launch the Modix desktop window automatically
+
+===
+
+🚀 Launching Modix Later
+
+To run Modix anytime after installation, just use:
+
+npm run dev
