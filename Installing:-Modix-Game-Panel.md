@@ -1,6 +1,7 @@
-🧩 Modix Game Panel Wiki
+🧩 Modix Game Panel Wiki (Linux)
 
-Welcome to the Modix Game Panel setup guide. Follow the steps below to get everything up and running.
+Welcome to the Modix Game Panel setup guide for Linux systems. Follow the steps below to get everything up and running.
+
 
 🚀 Installation Guide
 
