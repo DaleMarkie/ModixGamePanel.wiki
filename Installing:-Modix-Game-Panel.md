@@ -4,10 +4,10 @@ Welcome to the Modix Game Panel setup guide for Linux systems. Follow the steps 
 
 🐧 Requirements
 
-Node.js (v18+ recommended)
-Python 3
-pip3
-Git
+- Node.js (v18+ recommended)
+- Python 3
+- pip3
+- Git
 
 🚀 Installation Guide
 
