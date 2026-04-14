@@ -12,32 +12,32 @@ Welcome to the Modix Game Panel setup guide for Linux systems. Follow the steps 
 🚀 Installation Guide
 
 1️⃣ Update System
-sudo apt update
-sudo apt install git -y
+- sudo apt update
+- sudo apt install git -y
 
 2️⃣ Clone Repository
-git clone https://github.com/DaleMarkie/ModixGamePanel.git
-cd ModixGamePanel
+- git clone https://github.com/DaleMarkie/ModixGamePanel.git
+- cd ModixGamePanel
 
 3️⃣ Install Frontend Dependencies
-npm install
+- npm install
 
 4️⃣ Install Backend (Python) Dependencies
-pip3 install fastapi uvicorn requests apscheduler sse-starlette pyjwt
+- pip3 install fastapi uvicorn requests apscheduler sse-starlette pyjwt
 
 5️⃣ Run the Project
-npm run dev
+- npm run dev
 
 🌐 Access the Panel
 
-Once everything is running:
+- Once everything is running:
 
 - 🖥️ Frontend: http://localhost:3000/
 - ⚙️ Backend API: http://localhost:2010/
 
 📝 Notes
 
-This guide is for Linux (Ubuntu/Debian-based systems)
+- This guide is for Linux (Ubuntu/Debian-based systems)
 Recommended to use a Python virtual environment
 Make sure ports 3000 and 2010 are not in use
 
