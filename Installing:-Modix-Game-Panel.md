@@ -32,8 +32,8 @@ npm run dev
 
 Once everything is running:
 
-🖥️ Frontend: http://localhost:3000/
-⚙️ Backend API: http://localhost:2010/
+- 🖥️ Frontend: http://localhost:3000/
+- ⚙️ Backend API: http://localhost:2010/
 
 📝 Notes
 
