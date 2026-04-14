@@ -2,6 +2,12 @@
 
 Welcome to the Modix Game Panel setup guide for Linux systems. Follow the steps below to get everything up and running.
 
+🐧 Requirements
+
+Node.js (v18+ recommended)
+Python 3
+pip3
+Git
 
 🚀 Installation Guide
 
@@ -30,8 +36,9 @@ Once everything is running:
 ⚙️ Backend API: http://localhost:2010/
 
 📝 Notes
-Make sure you have Node.js and Python 3 installed.
-Recommended to use a virtual environment for Python dependencies.
-Ports 3000 and 2010 must be available.
+
+This guide is for Linux (Ubuntu/Debian-based systems)
+Recommended to use a Python virtual environment
+Make sure ports 3000 and 2010 are not in use
 
 Official support will be provided here by the DEV. https://discord.gg/C8VvaMvQzq
