@@ -13,12 +13,6 @@ This will start both services automatically:
 - 🌐 Frontend: http://localhost:3000/
 - ⚙️ Backend API: http://localhost:2010/ Start the project (DEV MODE)
 
-Check versions:
-
-node -v
-python3 --version
-npm -v
-
 🧹 Clean reinstall (if something breaks)
 
 If anything gets corrupted:
@@ -27,18 +21,6 @@ If anything gets corrupted:
 - npm install
 - npm run setup
 - npm run dev
-
-❗ Common Fixes
-
-Backend not starting
-
-Make sure setup completed:
-
-npm run setup
-
-- Port already in use
-- lsof -i :2010
-- kill -9 <PID>
 
 💡 Notes
 
