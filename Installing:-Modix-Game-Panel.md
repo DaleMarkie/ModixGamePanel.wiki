@@ -3,38 +3,10 @@
 ⚡ Quick Start (Linux / ChromeOS / Debian)
 
 1. Clone the project
-git clone https://github.com/DaleMarkie/ModixGamePanel.git
-→ This downloads the project from GitHub onto your computer.
-
-cd ModixGamePanel
-→ This moves you into the project folder so you can run commands inside it.
-
-npm run setup
-→ This installs EVERYTHING automatically:
-Frontend dependencies (Next.js)
-Python virtual environment (venv)
-Backend libraries (FastAPI, etc.)
-Checks that the backend can actually import and run
-npm run dev
-
-→ This starts the actual project:
-Frontend (website UI) runs on: http://localhost:3000
-Backend API runs on: http://localhost:2010
-
-2. Run automatic setup
-
-This installs everything (frontend + backend + Python environment):
-
-npm run setup
-
-- ✔ Installs Node modules
-- ✔ Creates Python virtual environment
-- ✔ Installs FastAPI backend dependencies
-- ✔ Verifies backend imports
-
-3. Start the project (DEV MODE)
-
-- npm run dev
+- git clone https://github.com/DaleMarkie/ModixGamePanel.git
+- cd ModixGamePanel
+- npm run setup → installs everything (frontend + backend + python)
+- npm run dev → starts the panel (frontend + API)
 
 This will start both services automatically:
 
