@@ -3,8 +3,23 @@
 ⚡ Quick Start (Linux / ChromeOS / Debian)
 
 1. Clone the project
-- git clone https://github.com/DaleMarkie/ModixGamePanel.git
-- cd ModixGamePanel
+git clone https://github.com/DaleMarkie/ModixGamePanel.git
+→ This downloads the project from GitHub onto your computer.
+
+cd ModixGamePanel
+→ This moves you into the project folder so you can run commands inside it.
+
+npm run setup
+→ This installs EVERYTHING automatically:
+Frontend dependencies (Next.js)
+Python virtual environment (venv)
+Backend libraries (FastAPI, etc.)
+Checks that the backend can actually import and run
+npm run dev
+
+→ This starts the actual project:
+Frontend (website UI) runs on: http://localhost:3000
+Backend API runs on: http://localhost:2010
 
 2. Run automatic setup
 
